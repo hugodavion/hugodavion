@@ -41,7 +41,7 @@ export const profile = {
     phone: '00 00 00 00 00',
     github: 'https://github.com/dariohd',
     linkedin: 'https://www.linkedin.com/in/hugodavion',
-    portfolio: 'https://dariohd.github.io/hugodavion/',
+    portfolio: 'https://hugodavion.vercel.app/',
   },
   services: [
     { icon: '🌐', label: 'Sites vitrines', desc: 'Landing pages, SEO, réservation, multilingue' },
