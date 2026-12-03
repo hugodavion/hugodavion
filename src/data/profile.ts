@@ -33,7 +33,7 @@ export const profile = {
   age: 22,
   bio: [
     'Développeur full stack, web et technicien réseaux. En alternance chez CGI (TypeScript, Java Spring, PostgreSQL) et en cycle ingénieur RIOC à UniLaSalle Amiens.',
-    'En parallèle, je conçois des logiciels métier desktop, des sites vitrines pour artisans/PME et des projets interactifs ou esport.',
+    'En parallèle, je conçois des logiciels métier desktop, des sites vitrines et des expériences interactives.',
     'Rigoureux, autonome et à l’aise autant en équipe qu’en environnement technique varié.',
   ],
   links: {
@@ -53,7 +53,7 @@ export const profile = {
     },
     {
       title: 'Expériences interactives',
-      desc: 'Portfolios gamifiés, jeux 2D navigateur, outils communautaires et esport.',
+      desc: 'Portfolios gamifiés, jeux 2D navigateur et outils communautaires.',
     },
   ],
 };
@@ -61,7 +61,7 @@ export const profile = {
 export const experiences: Experience[] = [
   {
     company: 'CGI',
-    period: '2025 – 2026',
+    period: '2025 – 2028',
     role: 'Alternance · Développeur full stack',
     highlights: [
       'Front-end TypeScript : interfaces, composants réutilisables et intégration API',
@@ -94,7 +94,7 @@ export const education: Education[] = [
   {
     school: 'UniLaSalle Amiens',
     degree: 'Cycle ingénieur RIOC (Réseaux, Informatique et Objets Connectés)',
-    period: '2025 – 2026',
+    period: '2025 – 2028',
     highlights: [
       'Architecture logicielle, réseaux et systèmes, full stack, cybersécurité, IoT',
     ],

@@ -55,7 +55,7 @@ export function RoomViewport() {
 
             <button
               type="button"
-              onClick={() => openPc('overview')}
+              onClick={() => openPc(null)}
               className="flex items-center gap-2 rounded-full border border-sky-400/40 bg-sky-500/15 px-3.5 py-1.5 text-xs font-semibold text-sky-100 shadow-lg shadow-sky-950/40 backdrop-blur-md transition hover:border-sky-300 hover:bg-sky-500/25 sm:text-sm"
             >
               <Monitor className="h-4 w-4 text-sky-300" />

@@ -16,7 +16,7 @@ Développeur full stack, web et technicien réseaux. En alternance chez **CGI** 
 
 | Période | Entreprise | Rôle |
 |---------|------------|------|
-| 2025 – 2026 | **CGI** | Alternance dev full stack (TypeScript, Spring, PostgreSQL) |
+| 2025 – 2028 | **CGI** | Alternance dev full stack (TypeScript, Spring, PostgreSQL) |
 | 2024 – 2025 | **Airbus Atlantic** | Alternance support N2, automatisation, parc 250+ postes |
 | 2023 – 2024 | **Numih** | Stages SQL, support, Active Directory, 150+ machines |
 
@@ -24,7 +24,7 @@ Développeur full stack, web et technicien réseaux. En alternance chez **CGI** 
 
 ## Formation
 
-- **Cycle ingénieur RIOC** · UniLaSalle Amiens (2025 – 2026, alternance)
+- **Cycle ingénieur RIOC** · UniLaSalle Amiens (2025 – 2028, alternance)
 - **Licence pro Réseaux et Génie Informatique** · IUT d'Amiens (2024 – 2025)
 - **BTS SIO option SLAM** · Lycée Saint-Rémi (2022 – 2024)
 
@@ -35,9 +35,9 @@ Développeur full stack, web et technicien réseaux. En alternance chez **CGI** 
 | Projet | Description | Stack / Lien |
 |--------|-------------|--------------|
 | **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(en cours · v1.3 fonctionnelle)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
-| **BulleTonSite** | Agence de sites vitrines sur mesure pour artisans & PME | JS, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
+| **BulleTonSite** | Concept d’agence de sites vitrines sur mesure pour artisans & PME | JS, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
 | **M.I.G.A.** | Connecte un export Genshin Impact GOOD/Leyline à `gcsim` et explique les résultats | Rust, Tauri, Windows |
-| **MyLittleLeague** | Pronostics League of Legends esport entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
+| **MyLittleLeague** | Pronostics League of Legends entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
 
 ---
 

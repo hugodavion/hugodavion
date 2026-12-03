@@ -163,19 +163,26 @@ export class BedroomScene extends Phaser.Scene {
       .setOrigin(0.5);
     this.promptContainer = this.add.container(0, 0, [this.promptBg, this.promptText]).setDepth(40).setVisible(false);
 
-    // 8. Keyboard & pointer controls
+    // 8. Keyboard & pointer controls (enableCapture=false so PC inputs like Terminal never get blocked)
     if (this.input.keyboard) {
       this.cursors = this.input.keyboard.createCursorKeys();
+      this.input.keyboard.removeCapture([
+        Phaser.Input.Keyboard.KeyCodes.UP,
+        Phaser.Input.Keyboard.KeyCodes.DOWN,
+        Phaser.Input.Keyboard.KeyCodes.LEFT,
+        Phaser.Input.Keyboard.KeyCodes.RIGHT,
+        Phaser.Input.Keyboard.KeyCodes.SPACE,
+      ]);
       this.keys = {
-        w: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W),
-        a: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.A),
-        s: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.S),
-        d: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D),
-        z: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.Z),
-        q: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.Q),
-        e: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.E),
-        enter: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.ENTER),
-        space: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.SPACE),
+        w: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W, false),
+        a: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.A, false),
+        s: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.S, false),
+        d: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D, false),
+        z: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.Z, false),
+        q: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.Q, false),
+        e: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.E, false),
+        enter: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.ENTER, false),
+        space: this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.SPACE, false),
       };
     }
 
@@ -215,8 +222,12 @@ export class BedroomScene extends Phaser.Scene {
       });
     });
 
-    // 9. Subscribe to phase transitions for camera zoom in/out
+    // 9. Subscribe to phase transitions for camera zoom in/out and keyboard isolation
     this.unsubscribeStore = useAppStore.subscribe((state) => {
+      if (this.input.keyboard) {
+        this.input.keyboard.enabled = state.phase === 'room';
+      }
+
       if (state.phase === this.lastPhase) return;
       const prev = this.lastPhase;
       this.lastPhase = state.phase;

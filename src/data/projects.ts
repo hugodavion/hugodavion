@@ -40,17 +40,17 @@ export const projects: Project[] = [
   {
     id: 'bulletonsite',
     name: 'BulleTonSite',
-    tagline: 'Agence de sites vitrines sur mesure pour artisans & PME',
+    tagline: 'Concept d’agence de sites vitrines sur mesure pour artisans & PME',
     description:
-      "Vitrine commerciale et studio de création web dédié aux artisans, commerçants et professionnels du tourisme : présentation des offres, carrousel interactif de réalisations, mini-navigateurs embarqués et modules JavaScript personnalisés.",
+      "Concept d’agence web dédié aux artisans, commerçants et professionnels du tourisme : présentation d’offres fictives/prototypes, carrousel interactif de réalisations, mini-navigateurs embarqués et modules JavaScript personnalisés.",
     highlights: [
-      'Positionnement clair pour artisans, indépendants et hébergements touristiques',
+      'Concept complet de vitrine commerciale pour artisans et hébergements touristiques',
       'Carrousel de réalisations avec aperçus interactifs',
       'Déploiement rapide, SEO local et architecture modulaire légère',
     ],
     status: 'En production',
     category: 'web',
-    tags: ['Agence', 'JavaScript', 'CSS Modules', 'SEO', 'Vercel'],
+    tags: ['Concept d’agence', 'JavaScript', 'CSS Modules', 'SEO', 'Vercel'],
     accent: '#f59e0b',
     liveUrl: 'https://www.bulletonsite.com',
     thumb: './projects/bulletonsite.jpg',
@@ -76,17 +76,17 @@ export const projects: Project[] = [
   {
     id: 'mylittleleague',
     name: 'MyLittleLeague',
-    tagline: 'Application de pronostics League of Legends esport entre amis',
+    tagline: 'Application de pronostics League of Legends entre amis',
     description:
-      "Plateforme web et mobile pensée pour faire ses pronostics sur les compétitions esport de League of Legends entre amis : suivi des matchs, classements en temps réel et expérience fluide conçue avec Expo / React Native.",
+      "Plateforme web et mobile pensée pour faire ses pronostics sur les compétitions League of Legends entre amis : suivi des matchs, classements en temps réel et expérience fluide conçue avec Expo / React Native.",
     highlights: [
-      'Pronostics de matchs esport League of Legends entre amis',
+      'Pronostics de matchs League of Legends entre amis',
       'Interface cross-platform fluide construite avec Expo & React Native Web',
       'Déployé sur Vercel avec stockage média intégré',
     ],
     status: 'En production',
     category: 'gaming',
-    tags: ['Expo', 'React Native', 'TypeScript', 'Esport', 'Vercel'],
+    tags: ['Expo', 'React Native', 'TypeScript', 'League of Legends', 'Vercel'],
     accent: '#34d399',
     liveUrl: 'https://mylittleleague.vercel.app',
     monogram: 'ML',
@@ -96,6 +96,6 @@ export const projects: Project[] = [
 export const projectCategoryLabels: Record<'all' | ProjectCategory, string> = {
   all: 'Tous',
   desktop: 'Desktop',
-  web: 'Web & Agence',
-  gaming: 'Gaming & Esport',
+  web: 'Web & Concepts',
+  gaming: 'Gaming',
 };

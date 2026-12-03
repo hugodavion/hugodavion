@@ -20,19 +20,19 @@ export interface DialogueState {
 
 interface AppState {
   phase: AppPhase;
-  activeTab: PcTabId;
+  /** Currently focused desktop window, or null when viewing the desktop hub itself. */
+  activeTab: PcTabId | null;
   selectedProjectId: string | null;
   nearbyZone: InteractiveZone | null;
   dialogue: DialogueState | null;
   soundEnabled: boolean;
   hasMovedInRoom: boolean;
-  shufflemonUnlocked: boolean;
   shufflemonBestScore: number;
 
   setPhase: (phase: AppPhase) => void;
-  openPc: (initialTab?: PcTabId) => void;
+  openPc: (initialTab?: PcTabId | null) => void;
   closePc: () => void;
-  setActiveTab: (tab: PcTabId) => void;
+  setActiveTab: (tab: PcTabId | null) => void;
   setSelectedProjectId: (id: string | null) => void;
   setNearbyZone: (zone: InteractiveZone | null) => void;
   openDialogue: (speaker: string, lines: string[]) => void;
@@ -57,25 +57,24 @@ function readBestScore(): number {
 
 export const useAppStore = create<AppState>((set, get) => ({
   phase: 'room',
-  activeTab: 'overview',
+  activeTab: null,
   selectedProjectId: null,
   nearbyZone: null,
   dialogue: null,
   soundEnabled: true,
   hasMovedInRoom: false,
-  shufflemonUnlocked: false,
   shufflemonBestScore: readBestScore(),
 
   setPhase: (phase) => set({ phase }),
 
-  openPc: (initialTab) =>
-    set((state) => ({
+  openPc: (initialTab = null) =>
+    set({
       phase: 'entering-pc',
       dialogue: null,
-      activeTab: initialTab ?? state.activeTab,
-    })),
+      activeTab: initialTab,
+    }),
 
-  closePc: () => set({ phase: 'leaving-pc' }),
+  closePc: () => set({ phase: 'leaving-pc', activeTab: null }),
 
   setActiveTab: (activeTab) =>
     set({
@@ -110,7 +109,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     if (!get().hasMovedInRoom) set({ hasMovedInRoom: true });
   },
 
-  unlockShufflemon: () => set({ shufflemonUnlocked: true, activeTab: 'shufflemon' }),
+  unlockShufflemon: () => set({ activeTab: 'shufflemon' }),
 
   recordShufflemonScore: (score) => {
     if (score <= get().shufflemonBestScore) return;
