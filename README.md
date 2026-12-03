@@ -1,32 +1,10 @@
 # Hugo Davion
 
-**Hugo Davion** · développeur full stack
+**Développeur Full Stack** · Alternance **CGI** & Cycle ingénieur **RIOC** à UniLaSalle Amiens *(2025 – 2028)*
 
-| | |
-|---|---|
-| **Portfolio interactif** | [hugodavion.vercel.app](https://hugodavion.vercel.app) |
-| **Dépôt** | [github.com/hugodavion/hugodavion](https://github.com/hugodavion/hugodavion) |
-| **Stack v2** | React 19, TypeScript, Vite 6, Tailwind CSS v4, Phaser 3, Zustand, Motion |
+> 🎮 **Portfolio interactif** (chambre pixel art + bureau PC) : **[hugodavion.vercel.app](https://hugodavion.vercel.app)**
 
-Développeur full stack, web et technicien réseaux. En alternance chez **CGI** (TypeScript, Java Spring, PostgreSQL) et en cycle ingénieur **RIOC** à UniLaSalle Amiens. Je conçois aussi des logiciels desktop, des sites vitrines et des expériences interactives.
-
----
-
-## Expérience
-
-| Période | Entreprise | Rôle |
-|---------|------------|------|
-| 2025 – 2028 | **CGI** | Alternance dev full stack (TypeScript, Spring, PostgreSQL) |
-| 2024 – 2025 | **Airbus Atlantic** | Alternance support N2, automatisation, parc 250+ postes |
-| 2023 – 2024 | **Numih** | Stages SQL, support, Active Directory, 150+ machines |
-
----
-
-## Formation
-
-- **Cycle ingénieur RIOC** · UniLaSalle Amiens (2025 – 2028, alternance)
-- **Licence pro Réseaux et Génie Informatique** · IUT d'Amiens (2024 – 2025)
-- **BTS SIO option SLAM** · Lycée Saint-Rémi (2022 – 2024)
+Développeur full stack, web et technicien réseaux. Je travaille au quotidien en **TypeScript, Java Spring et PostgreSQL** chez CGI, et je conçois en parallèle des logiciels desktop, des concepts web et des expériences interactives.
 
 ---
 
@@ -35,26 +13,55 @@ Développeur full stack, web et technicien réseaux. En alternance chez **CGI** 
 | Projet | Description | Stack / Lien |
 |--------|-------------|--------------|
 | **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(en cours · v1.3 fonctionnelle)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
-| **BulleTonSite** | Concept d’agence de sites vitrines sur mesure pour artisans & PME | JS, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
+| **BulleTonSite** | Concept d’agence de sites vitrines sur mesure pour artisans & PME | JavaScript, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
 | **M.I.G.A.** | Connecte un export Genshin Impact GOOD/Leyline à `gcsim` et explique les résultats | Rust, Tauri, Windows |
-| **MyLittleLeague** | Pronostics League of Legends entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
+| **MyLittleLeague** | Application de pronostics League of Legends entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
 
 ---
 
-## Lancer le portfolio en local
+## Parcours
 
-```bash
-npm install
-npm run dev
-```
+| Période | Structure | Rôle / Diplôme |
+|---------|-----------|----------------|
+| 2025 – 2028 | **CGI** | Alternance · Développeur full stack (TypeScript, Java Spring, PostgreSQL) |
+| 2025 – 2028 | **UniLaSalle Amiens** | Cycle ingénieur RIOC (Réseaux, Informatique et Objets Connectés) |
+| 2024 – 2025 | **Airbus Atlantic** | Alternance · Support N2 & automatisation (parc 250+ postes) |
+| 2024 – 2025 | **IUT d’Amiens** | Licence pro Réseaux et Génie Informatique |
+| 2023 – 2024 | **Numih** | Stages · SQL, automatisation, support & Active Directory |
+| 2022 – 2024 | **Lycée Saint-Rémi** | BTS SIO option SLAM |
 
-- `npm test` : lance les tests unitaires Vitest
-- `npm run build` : vérification TypeScript + build de production (`dist/`)
+---
+
+## Stack principale
+
+- **Frontend & Mobile** : TypeScript, React, Next.js, Tailwind CSS, Vite, Expo / React Native
+- **Backend & Données** : Java Spring, Node.js / Express, PostgreSQL, Supabase, SQL
+- **Desktop & Jeux** : Electron, Tauri (Rust), Phaser 3, Babylon.js, Godot 4, Unreal Engine 5
+- **Réseaux & Outils** : TCP/IP, VLAN, Linux, Windows Server, Active Directory, Git, Docker, Vercel
 
 ---
 
 ## Contact
 
+- **Portfolio** : [hugodavion.vercel.app](https://hugodavion.vercel.app)
 - **Email** : [davionhugo@gmail.com](mailto:davionhugo@gmail.com)
 - **LinkedIn** : [linkedin.com/in/hugodavion](https://www.linkedin.com/in/hugodavion)
 - **GitHub** : [github.com/hugodavion](https://github.com/hugodavion)
+
+---
+
+<details>
+<summary>À propos de ce dépôt (lancer le portfolio en local)</summary>
+
+Stack : React 19, TypeScript, Vite 6, Tailwind CSS v4, Phaser 3, Zustand, Motion.
+
+```bash
+npm install
+npm run dev      # serveur local (http://localhost:5174)
+npm test         # tests unitaires Vitest
+npm run build    # vérification TypeScript + build dist/
+```
+
+L’ancienne version du portfolio est conservée sur la branche `v1-legacy`.
+
+</details>
