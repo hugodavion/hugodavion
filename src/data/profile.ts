@@ -1,6 +1,6 @@
 export interface Skill {
   name: string;
-  category: 'fullstack' | 'frontend' | 'backend' | 'languages' | 'game' | 'creative' | 'tools' | 'network';
+  category: 'fullstack' | 'frontend' | 'backend' | 'languages' | 'game' | 'network' | 'tools';
 }
 
 export interface Experience {
@@ -22,21 +22,19 @@ export interface Language {
   level: string;
 }
 
+/** Core profile metadata displayed across the PC interface and terminal. */
 export const profile = {
-  /** Nom civil — CV, contact. */
   name: 'Hugo Davion',
-  /** Identité publique de ce portfolio interactif. */
-  brand: 'Hugo Davion',
-  alias: 'HD',
   handle: 'hugodavion',
-  title: 'Développeur full stack · alternance CGI',
-  tagline: 'Web, PWA, réseaux et expériences interactives, du pixel au WebGL.',
+  initials: 'HD',
+  title: 'Développeur full stack · Alternance CGI',
+  tagline: 'Applications web, logiciels desktop, réseaux et expériences interactives.',
   location: 'France',
   age: 22,
   bio: [
-    'Développeur full stack, web et technicien réseaux. En alternance chez CGI (front-end TypeScript, back-end Java Spring, PostgreSQL) et en cycle ingénieur RIOC à UniLaSalle Amiens.',
-    'En parallèle, je conçois des sites vitrines, PWA métier et petits jeux en indépendant.',
-    'Rigoureux, autonome et à l\'aise autant en équipe qu\'en environnement technique varié.',
+    'Développeur full stack, web et technicien réseaux. En alternance chez CGI (TypeScript, Java Spring, PostgreSQL) et en cycle ingénieur RIOC à UniLaSalle Amiens.',
+    'En parallèle, je conçois des logiciels métier desktop, des sites vitrines pour artisans/PME et des projets interactifs ou esport.',
+    'Rigoureux, autonome et à l’aise autant en équipe qu’en environnement technique varié.',
   ],
   links: {
     email: 'davionhugo@gmail.com',
@@ -45,40 +43,49 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/hugodavion',
   },
   services: [
-    { icon: '🌐', label: 'Sites vitrines', desc: 'Landing pages, SEO, réservation, multilingue' },
-    { icon: '⚙️', label: 'Apps métier', desc: 'PWA, tableaux de bord, API REST, offline-first' },
-    { icon: '🎮', label: 'Expériences ludiques', desc: 'Portfolios interactifs, jeux web, WebGL' },
+    {
+      title: 'Sites vitrines',
+      desc: 'Landing pages sur mesure, SEO local, performance et mise en ligne rapide.',
+    },
+    {
+      title: 'Apps & logiciels métier',
+      desc: 'Applications web, Electron / Tauri desktop, APIs REST et outils internes.',
+    },
+    {
+      title: 'Expériences interactives',
+      desc: 'Portfolios gamifiés, jeux 2D navigateur, outils communautaires et esport.',
+    },
   ],
 };
 
-export const experience: Experience[] = [
+export const experiences: Experience[] = [
   {
     company: 'CGI',
     period: '2025 – 2026',
-    role: 'Alternance · Dev full stack',
+    role: 'Alternance · Développeur full stack',
     highlights: [
-      'Front-end TypeScript : interfaces, composants et intégration API',
-      'Back-end Java Spring : services, logique métier et API REST',
-      'PostgreSQL : modélisation, requêtes et évolutions de schéma',
+      'Front-end TypeScript : interfaces, composants réutilisables et intégration API',
+      'Back-end Java Spring : services métier, endpoints REST et qualité logicielle',
+      'PostgreSQL : modélisation relationnelle, requêtes et évolutions de schéma',
     ],
   },
   {
     company: 'Airbus Atlantic · Méaulte',
     period: '2024 – 2025',
-    role: 'Alternance',
+    role: 'Alternance · Support N2 & Automatisation',
     highlights: [
-      'Scripts internes pour automatisation et réduction du temps de traitement',
-      'Support technique N2, parc de 250+ postes, gestion de workflow',
-      'Collaboration en anglais avec des équipes en Inde',
+      'Scripts internes pour automatiser les tâches récurrentes et réduire les délais',
+      'Support technique N2 sur un parc de 250+ postes et gestion de workflow',
+      'Collaboration quotidienne en anglais avec des équipes basées en Inde',
     ],
   },
   {
     company: 'Numih · Amiens',
     period: '2023 – 2024',
-    role: 'Stages',
+    role: 'Stages · SQL & Systèmes',
     highlights: [
-      'Requêtes SQL, automatisation de processus et documentation technique',
-      'Support utilisateur, maintenance de 150+ machines, Active Directory',
+      'Requêtes SQL, automatisation de processus internes et documentation technique',
+      'Support utilisateur, maintenance de 150+ machines et Active Directory',
     ],
   },
 ];
@@ -89,7 +96,7 @@ export const education: Education[] = [
     degree: 'Cycle ingénieur RIOC (Réseaux, Informatique et Objets Connectés)',
     period: '2025 – 2026',
     highlights: [
-      'Architecture logicielle, réseaux et systèmes, full stack, cybersécurité, objets connectés',
+      'Architecture logicielle, réseaux et systèmes, full stack, cybersécurité, IoT',
     ],
   },
   {
@@ -105,7 +112,7 @@ export const education: Education[] = [
     degree: 'BTS SIO option SLAM',
     period: '2022 – 2024',
     highlights: [
-      'POO (C#, Java), développement web, SQL/MySQL, UML, Linux/Windows, certification Cisco',
+      'POO (C#, Java), développement web, SQL/MySQL, UML, Linux/Windows, Cisco',
     ],
   },
 ];
@@ -115,52 +122,33 @@ export const languages: Language[] = [
   { name: 'Anglais', level: 'C1 professionnel' },
 ];
 
-export const softSkills = [
-  'Autonomie et proactivité',
-  'Organisation et rigueur',
-  'Résolution de problèmes',
-  'Communication technique',
-  'Adaptabilité',
-];
-
 export const skills: Skill[] = [
   { name: 'Full Stack', category: 'fullstack' },
   { name: 'Architecture web', category: 'fullstack' },
   { name: 'APIs REST', category: 'fullstack' },
-  { name: 'PWA', category: 'fullstack' },
+  { name: 'Electron / Tauri', category: 'fullstack' },
 
-  { name: 'React', category: 'frontend' },
+  { name: 'React / Next.js', category: 'frontend' },
   { name: 'TypeScript', category: 'frontend' },
-  { name: 'JavaScript', category: 'frontend' },
-  { name: 'HTML / CSS', category: 'frontend' },
-  { name: 'Vite / Next.js', category: 'frontend' },
-  { name: 'Framer Motion', category: 'frontend' },
-  { name: 'Zustand', category: 'frontend' },
   { name: 'Tailwind CSS', category: 'frontend' },
-  { name: 'Canvas / WASM', category: 'frontend' },
+  { name: 'Expo / React Native', category: 'frontend' },
+  { name: 'Vite & Motion', category: 'frontend' },
 
-  { name: 'Node.js / Express', category: 'backend' },
   { name: 'Java / Spring', category: 'backend' },
+  { name: 'Node.js / Express', category: 'backend' },
   { name: 'PostgreSQL', category: 'backend' },
-  { name: 'Supabase / Neon', category: 'backend' },
-  { name: 'SQL', category: 'backend' },
-  { name: 'API design', category: 'backend' },
+  { name: 'Supabase / SQL', category: 'backend' },
 
+  { name: 'TypeScript / JS', category: 'languages' },
   { name: 'Java', category: 'languages' },
+  { name: 'Rust', category: 'languages' },
   { name: 'C# / .NET', category: 'languages' },
   { name: 'Python', category: 'languages' },
-  { name: 'PHP', category: 'languages' },
-  { name: 'C++', category: 'languages' },
 
-  { name: 'Babylon.js', category: 'game' },
+  { name: 'Phaser 3', category: 'game' },
+  { name: 'Babylon.js / WebGL', category: 'game' },
   { name: 'Godot 4', category: 'game' },
   { name: 'Unreal Engine 5', category: 'game' },
-  { name: 'WebGL', category: 'game' },
-
-  { name: 'Montage vidéo', category: 'creative' },
-  { name: 'DaVinci Resolve', category: 'creative' },
-  { name: 'After Effects', category: 'creative' },
-  { name: 'Design UI', category: 'creative' },
 
   { name: 'TCP/IP & VLAN', category: 'network' },
   { name: 'Linux', category: 'network' },
@@ -170,49 +158,16 @@ export const skills: Skill[] = [
   { name: 'Git / GitHub', category: 'tools' },
   { name: 'Vercel', category: 'tools' },
   { name: 'Docker', category: 'tools' },
-  { name: 'Playwright', category: 'tools' },
+  { name: 'Playwright / Vitest', category: 'tools' },
   { name: 'Figma', category: 'tools' },
 ];
 
-export const skillCategories: Record<Skill['category'], string> = {
-  fullstack: 'Full Stack',
-  frontend: 'Frontend',
-  backend: 'Backend',
+export const skillCategoryLabels: Record<Skill['category'], string> = {
+  fullstack: 'Full Stack & Desktop',
+  frontend: 'Frontend & Mobile',
+  backend: 'Backend & Données',
   languages: 'Langages',
-  game: 'Game & 3D',
-  creative: 'Créatif & Vidéo',
+  game: 'Jeux & 3D',
   network: 'Réseaux & Systèmes',
   tools: 'Outils & DevOps',
 };
-
-export const desktopApps = [
-  { id: 'projects' as const, label: 'Projets', icon: '📁', color: '#58a8f0' },
-  { id: 'explorer' as const, label: 'Explorateur', icon: '🗂️', color: '#c8a070' },
-  { id: 'about' as const, label: 'À propos', icon: '👤', color: '#f0a8c8' },
-  { id: 'stack' as const, label: 'Stack', icon: '⚡', color: '#a868e8' },
-  { id: 'contact' as const, label: 'Contact', icon: '✉️', color: '#94c878' },
-  { id: 'notes' as const, label: 'Notes', icon: '📝', color: '#f0c060' },
-  { id: 'terminal' as const, label: 'Terminal', icon: '⌨️', color: '#8898b0' },
-  { id: 'settings' as const, label: 'Paramètres', icon: '⚙️', color: '#98a8c8' },
-];
-
-export const miniGames = [
-  { id: 'game-pong' as const, label: 'Pong', icon: '🏓', color: '#58a8f0' },
-  { id: 'game-snake' as const, label: 'Snake', icon: '🐍', color: '#94c878' },
-  { id: 'game-solitaire' as const, label: 'Solitaire', icon: '🃏', color: '#f0c060' },
-  { id: 'game-2048' as const, label: '2048', icon: '🔢', color: '#e878a8' },
-  { id: 'game-minesweeper' as const, label: 'Démineur', icon: '💣', color: '#8898b0' },
-  { id: 'game-memory' as const, label: 'Memory', icon: '🎴', color: '#f0a8c8' },
-  { id: 'game-breakout' as const, label: 'Breakout', icon: '🧱', color: '#c87858' },
-  { id: 'game-tetris' as const, label: 'Tetris', icon: '🟦', color: '#6898c8' },
-  { id: 'game-flappy' as const, label: 'Flappy', icon: '🐤', color: '#f0c060' },
-] as const;
-
-export type MiniGameId = (typeof miniGames)[number]['id'];
-
-export type DesktopAppId =
-  | (typeof desktopApps)[number]['id']
-  | MiniGameId
-  | 'project-detail';
-
-export const allDesktopApps = [...desktopApps, ...miniGames];

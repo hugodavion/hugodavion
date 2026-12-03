@@ -2,23 +2,13 @@
 
 **Hugo Davion** · développeur full stack
 
-> **Documentation technique du site** : [docs/SITE.md](./docs/SITE.md) (architecture React, portfolio, scène pixel, déploiement)
-
 | | |
 |---|---|
-| **URL production** | https://hugodavion.vercel.app |
+| **Portfolio interactif** | [hugodavion.vercel.app](https://hugodavion.vercel.app) |
 | **Dépôt** | [github.com/hugodavion/hugodavion](https://github.com/hugodavion/hugodavion) |
-| **Stack** | React 18, TypeScript, Vite, Zustand, Framer Motion, Canvas 2D |
+| **Stack v2** | React 19, TypeScript, Vite 6, Tailwind CSS v4, Phaser 3, Zustand, Motion |
 
-Développeur full stack, web et technicien réseaux. En alternance chez **CGI** (TypeScript, Java Spring, PostgreSQL) et en cycle ingénieur **RIOC** à UniLaSalle Amiens. Je conçois aussi des sites vitrines, PWA métier et expériences ludiques en indépendant.
-
----
-
-## Profil
-
-- **22 ans** · France · Permis B
-- **Français** langue maternelle · **Anglais C1** professionnel
-- Autonome, rigoureux, à l'aise en équipe comme en environnement technique varié
+Développeur full stack, web et technicien réseaux. En alternance chez **CGI** (TypeScript, Java Spring, PostgreSQL) et en cycle ingénieur **RIOC** à UniLaSalle Amiens. Je conçois aussi des logiciels desktop, des sites vitrines et des expériences interactives.
 
 ---
 
@@ -40,48 +30,31 @@ Développeur full stack, web et technicien réseaux. En alternance chez **CGI** 
 
 ---
 
-## Compétences
+## Projets mis en avant
 
-**Langages** · TypeScript, JavaScript, Java, C#, Python, PHP, SQL, C++  
-**Web** · React, Next.js, Vite, PWA, Tailwind, Framer Motion, Canvas, WASM  
-**Back-end** · Spring, Express, PostgreSQL, Supabase, API REST  
-**Réseaux** · TCP/IP, VLAN, Linux, Windows Server, Active Directory  
-**Game & 3D** · Babylon.js, Godot 4, Unreal Engine 5, WebGL  
-**Outils** · Git, Vercel, Docker, Playwright, Figma
-
----
-
-## Ce que je fais (indépendant)
-
-- **Sites vitrines** : landing pages, SEO, réservation, multilingue
-- **Apps métier** : tableaux de bord, PWA offline-first, outils internes
-- **Expériences interactives** : portfolios gamifiés, jeux navigateur, widgets IA
+| Projet | Description | Stack / Lien |
+|--------|-------------|--------------|
+| **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(en cours · v1.3 fonctionnelle)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
+| **BulleTonSite** | Agence de sites vitrines sur mesure pour artisans & PME | JS, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
+| **M.I.G.A.** | Connecte un export Genshin Impact GOOD/Leyline à `gcsim` et explique les résultats | Rust, Tauri, Windows |
+| **MyLittleLeague** | Pronostics League of Legends esport entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
 
 ---
 
-## Projets récents
+## Lancer le portfolio en local
 
-| Projet | Description | Lien |
-|--------|-------------|------|
-| La Maison d'Ela | Chambre d'hôtes, Dordogne | [lamaisondela.com](https://lamaisondela.com) |
-| Quai des Rêves | Maison d'hôtes, Bretagne | [quai-des-reves.vercel.app](https://quai-des-reves.vercel.app/) |
-| ETCBC | Charpente & construction bois | [etcbc-charpente.com](https://www.etcbc-charpente.com/) |
-| Bulle | Widget IA pour sites web | [bullechatbot.vercel.app](https://bullechatbot.vercel.app) |
-| Bulle ton site | Agence sites vitrines artisans | [bulletonsite.com](https://bulletonsite.com) |
+```bash
+npm install
+npm run dev
+```
 
-Ce dépôt contient mon **portfolio interactif** (scène pixel + bureau). Doc technique : [docs/SITE.md](docs/SITE.md).
+- `npm test` : lance les tests unitaires Vitest
+- `npm run build` : vérification TypeScript + build de production (`dist/`)
 
 ---
 
 ## Contact
 
 - **Email** : [davionhugo@gmail.com](mailto:davionhugo@gmail.com)
-- **Téléphone** : 00 00 00 00 00
 - **LinkedIn** : [linkedin.com/in/hugodavion](https://www.linkedin.com/in/hugodavion)
 - **GitHub** : [github.com/hugodavion](https://github.com/hugodavion)
-
----
-
-<p align="center">
-  <strong>Hugo Davion</strong> · France
-</p>

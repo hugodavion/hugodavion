@@ -1,29 +1,32 @@
 {
   "name": "hugodavion",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "Portfolio interactif de Hugo Davion",
+  "description": "Interactive Pokémon-inspired bedroom & PC portfolio of Hugo Davion",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "generate-collision": "node scripts/generate-collision.mjs",
-    "capture-thumbs": "node scripts/capture-thumbs.mjs"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "framer-motion": "^11.15.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "zustand": "^5.0.2"
+    "lucide-react": "^0.511.0",
+    "motion": "^12.12.1",
+    "phaser": "^3.88.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.5"
   },
   "devDependencies": {
-    "@types/react": "^18.3.18",
-    "@types/react-dom": "^18.3.5",
-    "@vitejs/plugin-react": "^4.3.4",
-    "playwright": "^1.61.1",
-    "pngjs": "^7.0.0",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.0"
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
   }
 }
