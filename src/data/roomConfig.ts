@@ -23,10 +23,10 @@ export const ROOM_HEIGHT = 343;
 
 /** Walkable interior perimeter inset from the sprite's outer walls. */
 export const ROOM_BOUNDS = {
-  left: 20,
-  right: 309,
-  top: 56,
-  bottom: 328,
+  left: 10,
+  right: 325,
+  top: 108,
+  bottom: 334,
 } as const;
 
 /** Spawn point near the center of the bedroom rug. */
@@ -38,24 +38,26 @@ export const PLAYER_SPAWN = {
 export const PLAYER_SPEED = 112;
 
 /**
- * Axis-aligned bounding boxes for solid furniture in nb2-bedroom.png.
- * Replaces the brittle v1 PNG collision mask with deterministic geometry.
+ * Axis-aligned bounding boxes for solid furniture in nb2-bedroom.png (329x343).
+ * Calibrated directly against the sprite pixel boundaries.
  */
 export const FURNITURE_COLLIDERS: Rect[] = [
-  // Left bookshelf
-  { id: 'bookshelf', x: 18, y: 54, w: 32, h: 64 },
-  // Top-center TV console & rug-side shelf
-  { id: 'tv', x: 58, y: 48, w: 144, h: 92 },
-  // Upper-right chest / dresser
-  { id: 'chest', x: 204, y: 52, w: 68, h: 54 },
-  // Bottom-center bench / table
-  { id: 'bench', x: 116, y: 300, w: 78, h: 30 },
+  // Top-left bookshelf / wardrobe
+  { id: 'bookshelf', x: 10, y: 76, w: 32, h: 66 },
+  // Top-left/center TV & console
+  { id: 'tv', x: 46, y: 94, w: 88, h: 52 },
+  // Top-center brown dresser
+  { id: 'chest', x: 136, y: 108, w: 68, h: 34 },
   // Right potted plant
-  { id: 'plant', x: 274, y: 160, w: 32, h: 46 },
-  // Lower-right bed
-  { id: 'bed', x: 266, y: 220, w: 46, h: 96 },
-  // Lower-left PC desk
-  { id: 'pc-desk', x: 18, y: 258, w: 32, h: 36 },
+  { id: 'plant', x: 294, y: 136, w: 34, h: 50 },
+  // Left red trash bin above the PC desk
+  { id: 'trash', x: 10, y: 202, w: 28, h: 34 },
+  // Full-height white PC desk along the lower-left wall
+  { id: 'pc-desk', x: 10, y: 236, w: 30, h: 99 },
+  // Bottom-center wooden bench
+  { id: 'bench', x: 108, y: 301, w: 90, h: 35 },
+  // Lower-right purple bed
+  { id: 'bed', x: 259, y: 272, w: 70, h: 64 },
 ];
 
 /** Interactive hotspots around the room. */
@@ -64,17 +66,17 @@ export const INTERACTIVE_ZONES: InteractiveZone[] = [
     id: 'pc',
     label: 'PC de Hugo',
     prompt: 'E · Allumer le PC',
-    x: 42,
-    y: 280,
-    radius: 34,
+    x: 46,
+    y: 276,
+    radius: 36,
   },
   {
     id: 'tv',
     label: 'Téléviseur',
     prompt: 'E · Regarder la TV',
-    x: 130,
-    y: 146,
-    radius: 30,
+    x: 90,
+    y: 148,
+    radius: 32,
     dialogue: [
       'Un match de League of Legends passe en direct à la télé !',
       '« Ça donne envie de lancer un pronostic sur MyLittleLeague… »',
@@ -85,8 +87,8 @@ export const INTERACTIVE_ZONES: InteractiveZone[] = [
     label: 'Bibliothèque',
     prompt: 'E · Examiner',
     x: 42,
-    y: 124,
-    radius: 26,
+    y: 144,
+    radius: 28,
     dialogue: [
       'Des livres sur TypeScript, Rust, Java Spring et l’architecture réseau.',
       'Une note dépasse : « Pense à allumer le PC en bas à gauche pour voir le portfolio ! »',
@@ -96,9 +98,9 @@ export const INTERACTIVE_ZONES: InteractiveZone[] = [
     id: 'bed',
     label: 'Lit',
     prompt: 'E · Se reposer',
-    x: 262,
-    y: 256,
-    radius: 28,
+    x: 256,
+    y: 296,
+    radius: 30,
     dialogue: [
       'Pas le temps de dormir, il y a encore des features à shipper sur Stockat !',
     ],
@@ -107,9 +109,9 @@ export const INTERACTIVE_ZONES: InteractiveZone[] = [
     id: 'stairs',
     label: 'Escaliers',
     prompt: 'E · Escaliers',
-    x: 292,
-    y: 86,
-    radius: 32,
+    x: 286,
+    y: 136,
+    radius: 36,
     dialogue: [
       'Bienvenue dans la chambre de Hugo Davion (v2).',
       'Approche-toi du PC en bas à gauche — ou clique sur « Ouvrir le PC » en haut à droite !',
