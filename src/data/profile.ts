@@ -38,7 +38,6 @@ export const profile = {
   ],
   links: {
     email: 'davionhugo@gmail.com',
-    phone: '00 00 00 00 00',
     github: 'https://github.com/hugodavion',
     linkedin: 'https://www.linkedin.com/in/hugodavion',
   },

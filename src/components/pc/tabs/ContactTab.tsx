@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Copy, ExternalLink, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { Check, Copy, ExternalLink, Github, Linkedin, Mail } from 'lucide-react';
 import { profile } from '../../../data/profile';
 
 /** Direct contact links with one-click email copy. */
@@ -60,19 +60,6 @@ export function ContactTab() {
             )}
           </button>
         </div>
-
-        <a
-          href={`tel:${profile.links.phone.replace(/\s+/g, '')}`}
-          className="flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-900/65 p-4 transition hover:border-sky-400/40"
-        >
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300">
-            <Phone className="h-4 w-4" />
-          </div>
-          <div>
-            <p className="text-xs text-slate-400">Téléphone</p>
-            <p className="text-sm font-semibold text-white">{profile.links.phone}</p>
-          </div>
-        </a>
 
         <a
           href={profile.links.github}
