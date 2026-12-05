@@ -4,7 +4,7 @@
 
 > **[hugodavion.vercel.app](https://hugodavion.vercel.app)**
 
-Développeur full stack, web et technicien réseaux. Je travaille au quotidien en **TypeScript, Java Spring et PostgreSQL** chez CGI, et je conçois en parallèle des logiciels desktop, web.
+Développeur full stack, web et technicien réseaux. Je travaille au quotidien en **TypeScript, Java Spring et PostgreSQL** chez CGI, et je conçois en parallèle des solutions desktop, web.
 
 ---
 
