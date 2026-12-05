@@ -12,10 +12,12 @@ Développeur full stack, web et technicien réseaux. Je travaille au quotidien e
 
 | Projet | Description | Stack / Lien |
 |--------|-------------|--------------|
-| **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(en cours · v1.3 fonctionnelle)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
-| **BulleTonSite** | Concept d’agence de sites vitrines sur mesure pour artisans & PME | JavaScript, CSS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
-| **M.I.G.A.** | Connecte un export Genshin Impact GOOD/Leyline à `gcsim` et explique les résultats | Rust, Tauri, Windows |
-| **MyLittleLeague** | Application de pronostics League of Legends entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
+| **[M.I.G.A.](https://github.com/hugodavion/miga)** | Optimiseur d'équipes, calculateur DPS et analyse de builds Genshin Impact basé sur `gcsim` & KQM | Rust, Tauri, React, Windows · [Releases](https://github.com/hugodavion/miga/releases) |
+| **[Bulle](https://github.com/hugodavion/bullechatbot)** | Assistant IA embarquable pour sites web (widget JS, RAG, crawl auto, multi-LLM, tests Playwright) | Next.js 15, TypeScript, Vercel · [bullechatbot.vercel.app](https://bullechatbot.vercel.app) |
+| **[maMaisonConnectee](https://github.com/hugodavion/maMaison)** | Console domotique locale + relais distant sécurisé (scrypt, TOTP, MQTT) | Python, FastAPI, Node.js · [mamaisonconnectee.vercel.app](https://mamaisonconnectee.vercel.app) |
+| **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(code source privé)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
+| **BulleTonSite** | Création de sites vitrines et outils web sur mesure pour artisans, hôtes & PME | HTML/CSS/JS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
+| **MyLittleLeague** | Application de pronostics League of Legends esport entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
 
 ---
 
@@ -35,7 +37,7 @@ Développeur full stack, web et technicien réseaux. Je travaille au quotidien e
 ## Stack principale
 
 - **Frontend & Mobile** : TypeScript, React, Next.js, Tailwind CSS, Vite, Expo / React Native
-- **Backend & Données** : Java Spring, Node.js / Express, PostgreSQL, Supabase, SQL
+- **Backend & Données** : Java Spring, Python (FastAPI), Node.js / Express, PostgreSQL, Supabase, SQL
 - **Desktop & Jeux** : Electron, Tauri (Rust), Phaser 3, Babylon.js, Godot 4, Unreal Engine 5
 - **Réseaux & Outils** : TCP/IP, VLAN, Linux, Windows Server, Active Directory, Git, Docker, Vercel
 
