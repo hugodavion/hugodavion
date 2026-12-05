@@ -12,7 +12,7 @@ Développeur full stack, web et technicien réseaux. Je travaille au quotidien e
 
 | Projet | Description | Stack / Lien |
 |--------|-------------|--------------|
-| **[M.I.G.A.](https://github.com/hugodavion/miga)** | Optimiseur d'équipes, calculateur DPS et analyse de builds Genshin Impact basé sur `gcsim` & KQM | Rust, Tauri, React, Windows · [Releases](https://github.com/hugodavion/miga/releases) |
+| **[M.I.G.A.](https://github.com/hugodavion/miga)** | Optimiseur d'équipes, calculateur DPS et analyse de builds Genshin Impact basé sur `gcsim` & KQM | Rust, Tauri, React, Windows / macOS / Linux · [miga-genshin.vercel.app](https://miga-genshin.vercel.app) |
 | **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(code source privé)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
 | **[Bulle](https://github.com/hugodavion/bullechatbot)** | Assistant IA embarquable pour sites web (widget JS, RAG, crawl auto, multi-LLM, tests Playwright) | Next.js 15, TypeScript, Vercel · [bullechatbot.vercel.app](https://bullechatbot.vercel.app) |
 | **[maMaisonConnectee](https://github.com/hugodavion/maMaison)** | Console domotique locale + relais distant sécurisé (scrypt, TOTP, MQTT) | Python, FastAPI, Node.js · [mamaisonconnectee.vercel.app](https://mamaisonconnectee.vercel.app) |
