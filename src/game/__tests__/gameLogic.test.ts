@@ -22,12 +22,14 @@ describe('roomConfig.findNearestZone', () => {
 });
 
 describe('projects ordering', () => {
-  it('lists Stockat first, followed by BulleTonSite, M.I.G.A., and MyLittleLeague', () => {
+  it('lists M.I.G.A. first, followed by Stockat, Bulle, maMaison, MyLittleLeague, and BulleTonSite', () => {
     expect(projects.map((p) => p.id)).toEqual([
-      'stockat',
-      'bulletonsite',
       'miga',
+      'stockat',
+      'bulle',
+      'mamaison',
       'mylittleleague',
+      'bulletonsite',
     ]);
   });
 });
