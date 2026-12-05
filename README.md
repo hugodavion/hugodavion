@@ -16,7 +16,7 @@ Développeur full stack, web et technicien réseaux. Je travaille au quotidien e
 | **[Bulle](https://github.com/hugodavion/bullechatbot)** | Assistant IA embarquable pour sites web (widget JS, RAG, crawl auto, multi-LLM, tests Playwright) | Next.js 15, TypeScript, Vercel · [bullechatbot.vercel.app](https://bullechatbot.vercel.app) |
 | **[maMaisonConnectee](https://github.com/hugodavion/maMaison)** | Console domotique locale + relais distant sécurisé (scrypt, TOTP, MQTT) | Python, FastAPI, Node.js · [mamaisonconnectee.vercel.app](https://mamaisonconnectee.vercel.app) |
 | **Stockat** | Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge *(code source privé)* | Next.js, Electron, TypeScript · [Releases](https://github.com/hugodavion/stockat-releases) |
-| **BulleTonSite** | Création de sites vitrines et outils web sur mesure pour artisans, hôtes & PME | HTML/CSS/JS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
+| **BulleTonSite** | Concept / maquette vitrine d'agence web (projet de démonstration non commercial) | HTML/CSS/JS, Vercel · [bulletonsite.com](https://www.bulletonsite.com) |
 | **MyLittleLeague** | Application de pronostics League of Legends esport entre amis | Expo, React Native, TypeScript · [mylittleleague.vercel.app](https://mylittleleague.vercel.app) |
 
 ---
