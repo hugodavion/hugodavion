@@ -2,9 +2,9 @@
 
 **Développeur Full Stack** · Alternance **CGI** & Cycle ingénieur **RIOC** à UniLaSalle Amiens *(2025 – 2028)*
 
-> 🎮 **Portfolio interactif** (chambre pixel art + bureau PC) : **[hugodavion.vercel.app](https://hugodavion.vercel.app)**
+> **[hugodavion.vercel.app](https://hugodavion.vercel.app)**
 
-Développeur full stack, web et technicien réseaux. Je travaille au quotidien en **TypeScript, Java Spring et PostgreSQL** chez CGI, et je conçois en parallèle des logiciels desktop, des concepts web et des expériences interactives.
+Développeur full stack, web et technicien réseaux. Je travaille au quotidien en **TypeScript, Java Spring et PostgreSQL** chez CGI, et je conçois en parallèle des logiciels desktop, web.
 
 ---
 
