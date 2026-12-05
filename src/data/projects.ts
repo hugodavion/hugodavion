@@ -24,7 +24,7 @@ export const projects: Project[] = [
     name: 'Stockat',
     tagline: 'Logiciel Windows local de suivi du stock, des achats, des ventes et de la marge',
     description:
-      "Application desktop Windows conçue pour piloter l'achat-revente au quotidien : inventaire complet, journal des achats et ventes, calcul automatique de la marge et du chiffre d'affaires, sauvegardes locales et mises à jour automatiques. Encore en finition visuelle (logo en cours), mais déjà très fonctionnel en v1.3.",
+      "Application desktop Windows conçue pour piloter l'achat-revente au quotidien : inventaire complet, journal des achats et ventes, dépôt-vente, livre des recettes, calcul automatique de la marge et du chiffre d'affaires, sauvegardes locales et mises à jour automatiques.",
     highlights: [
       'Suivi du stock, du journal financier et de la marge en temps réel',
       'Fonctionnement 100 % local avec sauvegardes intégrées',
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     category: 'desktop',
     tags: ['Next.js', 'Electron', 'TypeScript', 'Windows', 'Auto-update'],
     accent: '#38bdf8',
-    releaseUrl: 'https://github.com/hugodavion/stockat-releases',
+    releaseUrl: 'https://github.com/hugodavion/stockat/releases',
     monogram: 'ST',
   },
   {
